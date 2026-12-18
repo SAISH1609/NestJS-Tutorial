@@ -66,19 +66,19 @@ export class UsersController {
     //     return user;
     // }
 
-    @Post()
-    creteUser(@Body() body:any){
-        const existingUser = true;
+    // @Post()
+    // createUser(@Body() body:any){
+    //     const existingUser = true;
 
-        if(existingUser){
-            throw new ConflictException(
-                'Email is alredy Exists'
-            )
-        }
-        return {
-            messahe:"User creted Successfully"
-        }
-    }
+    //     if(existingUser){
+    //         throw new ConflictException(
+    //             'Email alredy Exists'
+    //         )
+    //     }
+    //     return {
+    //         message:"User created Successfully"
+    //     }
+    // }
 
     @Get('server-error')
     getServerErr(){
