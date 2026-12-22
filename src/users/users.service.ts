@@ -24,13 +24,13 @@ export class UsersService {
         return this.userModel.findOne({ email })
     }
 
-    async findByID(id:string){
-        // return this.userModel.findById(id)
-        const user = this.userModel.findById(id);
+    async findByID(id: string) {
+    const user = await this.userModel.findById(id);
 
-        if(!user){
-            throw new NotFoundException("User not found")
-        }
-        return user;
+    if (!user) {
+        throw new NotFoundException("User not found");
     }
+
+    return user;
+    }   
 }
