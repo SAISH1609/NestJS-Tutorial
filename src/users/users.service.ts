@@ -17,7 +17,7 @@ export class UsersService {
         return this.userModel.create(createUserDto)
     }
 
-    async findAll(name?:string,email?:string,minAge?:number,maxAge?:number,page:number=1,limit:number=10){
+    async findAll(name?:string,email?:string,minAge?:number,maxAge?:number,page:number=1,limit:number=5){
         const filter : any = {};
         if(name){
             filter.name=name
