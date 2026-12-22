@@ -10,7 +10,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       host:"localhost",
       port:5432,
       username:"postgres",
-      password:"Mohit12345",
+      password:"POSTGRESQL_PASSWORD",
       database:"nestjs_course",
       autoLoadEntities:true,
       synchronize:true,
