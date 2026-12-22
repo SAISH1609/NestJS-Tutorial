@@ -42,7 +42,7 @@ export class UsersService {
         return this.userModel.findByIdAndUpdate(
             id,
             updateUserDto,
-            {new : true}
+            { returnDocument: 'after' }
         )
     }
 }
