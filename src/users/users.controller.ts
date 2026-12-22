@@ -15,7 +15,7 @@ export class UsersController {
     @Get()
     findAll(
         @Query('page') page:string = "1",
-        @Query('limit') limit:string = '10'
+        @Query('limit') limit:string = '5'
     ){
         return this.userService.findAll(
             Number(page),
