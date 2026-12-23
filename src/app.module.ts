@@ -11,7 +11,7 @@ import { UsersModule } from './users/users.module';
       host:"localhost",
       port:5432,
       username:"postgres",
-      password:"Mohit12345",
+      password:"POSTGRES_PASSWORD",
       database:"nestjs_course",
       autoLoadEntities:true,
       synchronize:true,
