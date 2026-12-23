@@ -29,7 +29,7 @@ export class UsersService {
         });
         if(!user){
             throw new NotFoundException(
-                "User ID notn found"
+                "User ID not found"
             )
         }
         return user;
