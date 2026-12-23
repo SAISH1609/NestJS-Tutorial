@@ -12,7 +12,7 @@ import { PostsModule } from './posts/posts.module';
       host:"localhost",
       port:5432,
       username:"postgres",
-      password:"Mohit12345",
+      password:"POSTGRES_PASSWORD",
       database:"nestjs_course",
       autoLoadEntities:true,
       synchronize:true,
