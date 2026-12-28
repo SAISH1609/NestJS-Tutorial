@@ -16,7 +16,7 @@ import { ConfigService } from '@nestjs/config';
             useFactory: (configService:ConfigService)=>{
                 const secret = configService.get<string>("JWT_SECRET");
                 if(!secret){
-                    throw new Error('JWT secret is not configure')
+                    throw new Error('JWT secret is not configured')
                 }
                 return {
                     secret,
