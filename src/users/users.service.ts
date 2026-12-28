@@ -2,7 +2,7 @@ import { ConflictException, Injectable, NotFoundException } from '@nestjs/common
 import { InjectRepository } from '@nestjs/typeorm';
 import { User } from './user.entity';
 import { Repository } from 'typeorm';
-import { RegiterDto } from './dto/register.dto';
+import { RegisterDto } from './dto/register.dto';
 import * as bcrypt from 'bcrypt';
 
 @Injectable()
@@ -12,7 +12,7 @@ export class UsersService {
         private readonly userRepository:Repository<User>
     ){}
 
-    async register(registerDto:RegiterDto){
+    async register(registerDto:RegisterDto){
       const existingUser = await this.userRepository.findOne({
         where:{email: registerDto.email}
       })

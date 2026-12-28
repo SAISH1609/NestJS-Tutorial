@@ -1,6 +1,6 @@
 import { Body, Controller, Post } from '@nestjs/common';
 import { UsersService } from './users.service';
-import { RegiterDto } from './dto/register.dto';
+import { RegisterDto } from './dto/register.dto';
 
 @Controller('users')
 export class UsersController {
@@ -9,7 +9,7 @@ export class UsersController {
     ){}
 
     @Post('register')
-    register(@Body() registerDto:RegiterDto){
+    register(@Body() registerDto:RegisterDto){
         return this.usersService.register(registerDto)
     }
 }

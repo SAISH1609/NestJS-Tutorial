@@ -1,6 +1,6 @@
 import { IsEmail, IsInt, IsNotEmpty, IsString, Min, MinLength } from "class-validator";
 
-export class RegiterDto{
+export class RegisterDto{
     @IsNotEmpty({
         message:"Name is Required"
     })
