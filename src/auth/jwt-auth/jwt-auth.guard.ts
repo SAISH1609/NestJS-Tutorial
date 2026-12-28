@@ -14,14 +14,14 @@ export class JwtAuthGuard implements CanActivate {
     }
     const [scheme,token]= authHeader.split(' ');
     if(scheme !== 'Bearer' || !token){
-      throw new UnauthorizedException("Invalid aith Format");
+      throw new UnauthorizedException("Invalid auth Format");
     }
     try{
       const payload = await this.jwtService.verifyAsync(token);
       request.user = payload
       return true;
     } catch{
-      throw new UnauthorizedException("Invalid or expired Token")
+      throw new UnauthorizedException("Invalid or expired token")
     }
   }
 }
