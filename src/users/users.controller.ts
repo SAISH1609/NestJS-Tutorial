@@ -2,9 +2,9 @@ import { Body, Controller, Post, UseGuards,Get, Req } from '@nestjs/common';
 import { UsersService } from './users.service';
 import { RegiterDto } from './dto/register.dto';
 import { LoginDto } from './dto/login.dto';
-import { JwtAuthGuard } from 'src/auth/jwt-auth/jwt-auth.guard';
-import { RolesGuard } from 'src/auth/jwt-auth/roles.guard';
-import { Roles } from 'src/auth/jwt-auth/roles.decorator';
+import { JwtAuthGuard } from '../auth/jwt-auth/jwt-auth.guard';
+import { RolesGuard } from '../auth/jwt-auth/roles.guard';
+import { Roles } from '../auth/jwt-auth/roles.decorator';
 
 type AuthenticatedRequest = Request & {
     user:{

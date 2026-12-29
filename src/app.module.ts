@@ -15,7 +15,7 @@ import { ConfigModule } from '@nestjs/config';
       host:"localhost",
       port:5432,
       username:"postgres",
-      password:"Mohit12345",
+      password:"$l!mBunny65rtycY",
       database:"nestjs_course",
       autoLoadEntities:true,
       synchronize:true,
